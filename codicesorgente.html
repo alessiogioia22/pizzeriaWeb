@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pizzeria Bella Napoli</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fffaf3;
+    color: #29231f;
+}
+
+header {
+    background: #172d22;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #f5bd55;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #f5bd55;
+}
+
+.hero {
+    height: 600px;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url('https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1600')
+    center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 21px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #d94b32;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    display: inline-block;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #b73520;
+    transform: scale(1.05);
+}
+
+section {
+    padding: 80px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 45px;
+    color: #172d22;
+}
+
+.about {
+    text-align: center;
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+.menu {
+    background: #f3eadc;
+}
+
+.pizza-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+    gap: 25px;
+}
+
+.pizza-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+    transition: .3s;
+}
+
+.pizza-card:hover {
+    transform: translateY(-8px);
+}
+
+.pizza-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.pizza-info {
+    padding: 20px;
+}
+
+.pizza-info h3 {
+    color: #172d22;
+    margin-bottom: 10px;
+}
+
+.pizza-info p {
+    color: #666;
+    line-height: 1.5;
+}
+
+.price {
+    color: #d94b32;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.contact {
+    background: #172d22;
+    color: white;
+    text-align: center;
+}
+
+.contact .section-title {
+    color: #f5bd55;
+}
+
+.contact p {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+footer {
+    background: #101e17;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+@media(max-width:768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .hero {
+        height: 480px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🍕 Bella Napoli</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#chi-siamo">Chi siamo</a>
+        <a href="#menu">Menu</a>
+        <a href="#galleria">Galleria</a>
+        <a href="#contatti">Contatti</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<div class="hero" id="home">
+    <h1>Benvenuti da Bella Napoli</h1>
+    <p>La vera pizza napoletana, fatta con passione.</p>
+    <a href="#menu" class="btn">SCOPRI IL MENU</a>
+</div>
+
+<!-- CHI SIAMO -->
+<section id="chi-siamo">
+    <h2 class="section-title">La nostra storia</h2>
+
+    <div class="about">
+        <p>
+            Benvenuti nella nostra pizzeria!
+            Da Bella Napoli portiamo in tavola il sapore
+            autentico della tradizione italiana.
+            Utilizziamo ingredienti selezionati, impasti
+            preparati con cura e tanta passione.
+            Ogni pizza è un'esperienza di gusto!
+        </p>
+    </div>
+</section>
+
+<!-- MENU -->
+<section class="menu" id="menu">
+    <h2 class="section-title">Le nostre pizze</h2>
+
+    <div class="pizza-container">
+
+        <div class="pizza-card">
+            <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=600" alt="Pizza Margherita">
+            <div class="pizza-info">
+                <h3>Margherita</h3>
+                <p>Pomodoro, mozzarella, basilico e olio EVO.</p>
+                <div class="price">€ 6,50</div>
+            </div>
+        </div>
+
+        <div class="pizza-card">
+            <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=600" alt="Pizza Diavola">
+            <div class="pizza-info">
+                <h3>Diavola</h3>
+                <p>Pomodoro, mozzarella e salame piccante.</p>
+                <div class="price">€ 8,00</div>
+            </div>
+        </div>
+
+        <div class="pizza-card">
+            <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=600" alt="Pizza Quattro Formaggi">
+            <div class="pizza-info">
+                <h3>Quattro Formaggi</h3>
+                <p>Mozzarella, gorgonzola, fontina e parmigiano.</p>
+                <div class="price">€ 9,00</div>
+            </div>
+        </div>
+
+        <div class="pizza-card">
+            <img src="https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=600" alt="Pizza Capricciosa">
+            <div class="pizza-info">
+                <h3>Capricciosa</h3>
+                <p>Pomodoro, mozzarella, prosciutto, funghi, carciofi e olive.</p>
+                <div class="price">€ 9,50</div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- GALLERIA -->
+<section id="galleria">
+    <h2 class="section-title">La nostra pizzeria</h2>
+
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=600" alt="Pizza artigianale">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600" alt="Pizza appena sfornata">
+        <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=600" alt="Pizza con ingredienti freschi">
+    </div>
+</section>
+
+<!-- CONTATTI -->
+<section class="contact" id="contatti">
+    <h2 class="section-title">Vieni a trovarci!</h2>
+
+    <p>📍 Via Roma 123, Napoli</p>
+    <p>📞 +39 333 1234567</p>
+    <p>🕒 Tutti i giorni: 19:00 - 23:30</p>
+
+    <br>
+
+    <a class="btn"
+       href="https://wa.me/393331234567?text=Buonasera,%20vorrei%20prenotare%20un%20tavolo"
+       target="_blank">
+       PRENOTA SU WHATSAPP
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Bella Napoli - Tutti i diritti riservati.</p>
+    <p>Realizzato con ❤️ per gli amanti della pizza.</p>
+</footer>
+
+</body>
+</html>
